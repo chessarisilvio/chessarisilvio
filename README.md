@@ -1,48 +1,38 @@
 # Silvio Chessari
 
-AI Infrastructure Engineer | LLM Researcher | Embedded Systems Specialist
+**LLM Researcher | AI Infrastructure Engineer | Embedded Systems Specialist**
 
-**Stack:**
-| Category          | Technologies                                                                 |
-|-------------------|-----------------------------------------------------------------------------|
-| **LLM**           | GGUF, LoRA, vLLM, LiteLLM, ComfyUI, AutoGPT, Ollama                        |
-| **Infrastructure**| NVIDIA Tesla P40 (sm_61), RTX 3050, CUDA workarounds, Tailscale, MQTT      |
-| **Embedded**      | Arduino R4 WiFi, ESP32, Home Assistant, HID controllers                     |
-| **Automation**    | Bash, Python, systemd, Playwright, Obsidian vault hooks                    |
+```bash
+| Stack          | Tools & Versions                     |
+|----------------|--------------------------------------|
+| **LLM**        | GGUF, GGML, llama.cpp, vLLM         |
+| **GPU**        | CUDA 12.4, sm_61 (P40), sm_86 (3050)|
+| **Infra**      | Docker, Tailscale, MQTT, OpenClaw    |
+| **Embedded**   | ESP32, Arduino R4, HID, MQTT        |
+| **Automation** | Bash, Python, Playwright, Systemd   |
+```
 
-## LLM Research & AI Infrastructure
+## LLM Research
 
-**mini-phase-twin-30b-low-vram-gguf**
-Low-VRAM GGUF model for consumer GPUs (Tesla P40/RTX 3050) with dynamic auto-tuning for Gemma-4-26B.
+- **add-video-input-support-to-llamacpp-mtmd** – Video frame acquisition pipeline for llama.cpp with CUDA workarounds for unsupported GPUs (P40 sm_61)
+- **auto-quantization-pipeline-gguf** – Automated GGUF quantization benchmarking for NVIDIA consumer GPUs (P40/3050)
+- **ai-model-selector-physical-controller** – ESP32-based physical controller for local LLM model selection via HID
 
-**auto-quantization-pipeline-gguf**
-Automated pipeline for downloading LLM checkpoints, benchmarking on local hardware, and generating optimized GGUF files.
+## AI Infrastructure
 
-**ai-gateway-in-prod-alternative-concrete-a-litellm**
-Analysis of 10 LiteLLM alternatives for NVIDIA consumer hardware stacks with focus on multi-model routing and OpenAI compatibility.
+- **ai-dashboard** – Local monitoring dashboard (port 9190) with GPU stats, agenda, and task automation
+- **ai-gateway-in-prod-alternative-concrete-a-litellm** – OpenClaw-based AI gateway for NVIDIA consumer hardware
+- **ai-home-assistant-hid-dashboard** – Arduino R4 WiFi dashboard with MQTT/Tailscale integration
 
-## AI Infrastructure & Tools
+## Tools & Automation
 
-**ai-dashboard**
-Local monitoring dashboard (port 9190) with GPU stats, service status, agenda integration, and automated idea generation.
+- **dictate** – Local Whisper dettatura for Claude Code (Italian support via GPU)
+- **auto-vault-journal** – Automated Obsidian vault updates via Claude Code hooks
+- **ai-influencer-pubblicazione-social** – Social media pipeline with Playwright and Systemd scheduling
 
-**ai-home-assistant-hid-dashboard**
-Physical HID dashboard with Arduino R4 WiFi, ESP32, and MQTT/Tailscale integration for local AI stack monitoring.
+## Embedded & Hardware
 
-**dictate-whisper-local**
-Whisper-based local dictation for Claude Code (Italian support via GPU-accelerated `turbo` mode).
+- **mini-phase-twin-30b-low-vram-gguf-model** – Low-VRAM GGUF model for embedded deployment
+- **barocco-digital** – Agency website (Astro+Tailwind) with Cloudflare Pages deployment
 
-## Embedded & Hardware Projects
-
-**ai-model-selector-physical-controller**
-ESP32-based physical controller for local AI model selection with encoder navigation and OLED feedback.
-
-**add-video-input-support-to-llamacpp-mtmd**
-Video input support for llama.cpp with CMake modifications and Python demo scripts.
-
-**3d-blender-procedural-pipeline**
-Local 3D pipeline using Blender with procedural generation and real CC0 assets for quality leap.
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silviochessari&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silvioc&show_icons=true&theme=dark)
